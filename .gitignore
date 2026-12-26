@@ -1,0 +1,107 @@
+# ==========================================
+# Terraform & Infrastructure as Code
+# ==========================================
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfvars
+*.tfvars.json
+!terraform.tfvars.example
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+tfplan
+*.tfplan
+
+# ==========================================
+# Secrets, Keys, Certificates & Vault
+# ==========================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*credentials*.json
+*service-account*.json
+vault-init-keys.json
+root_token.txt
+kubeconfig*
+*.kubeconfig
+
+# ==========================================
+# Python / FastAPI (full-stack-fastapi-travelops)
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# ==========================================
+# Node.js / React / Vite Frontend
+# ==========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+frontend/dist/
+frontend/dist-ssr/
+*.local
+.eslintcache
+playwright-report/
+test-results/
+
+# ==========================================
+# Database Dumps & Temporary Backups
+# ==========================================
+*.sql
+*.dump
+*.pgdump
+*.bak
+*.tar.gz
+
+# ==========================================
+# IDE, OS & Editor Artifacts
+# ==========================================
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
