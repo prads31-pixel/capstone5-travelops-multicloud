@@ -20,3 +20,13 @@ variable "gcp_project_number" {
   default     = "411945726243"
   description = "GCP Project Number"
 }
+
+variable "mithilesh_email" {
+  type    = string
+  default = "008kaur.mithlesh@gmail.com"
+}
+
+variable "durgesh_email" {
+  type    = string
+  default = "durgesh.kumar308@gmail.com"
+}
