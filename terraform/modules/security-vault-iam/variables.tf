@@ -15,3 +15,13 @@ variable "dr_bucket_name" {
   type        = string
   default     = "travelops-capstone5-dr-backups"
 }
+
+variable "mithilesh_email" {
+  type    = string
+  default = "008kaur.mithlesh@gmail.com"
+}
+
+variable "durgesh_email" {
+  type    = string
+  default = "durgesh.kumar308@gmail.com"
+}
